@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Museo Regional Casa Verde</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    .contacto-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      font-family: Georgia, serif;
+    }
+    .contacto-info {
+      flex: 1 1 400px;
+      margin-right: 20px;
+    }
+    .contacto-info h2 {
+      text-align: center;
+    }
+    .contacto-info p {
+      margin: 10px 0;
+      line-height: 1.5;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #0084FF;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+    .mapa {
+      flex: 1 1 500px;
+      min-width: 300px;
+      height: 400px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header-museo">
+    <h1>Museo Regional Casa Verde</h1>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">Historia</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="contacto-container">
+      <!-- Información de contacto -->
+      <div class="contacto-info">
+        <h2>CONTÁCTANOS:</h2>
+        <p><strong>Email:</strong> museotuxtepec@gmail.com</p>
+        <a class="whatsapp-btn" href="https://wa.me/1234567890" target="_blank">WhatsApp</a>
+
+        <p><strong>Dirección:</strong><br>
+        C. Vicente Guerrero s/n<br>
+        Colonia Centro 68300<br>
+        San Juan Bautista Tuxtepec, Oaxaca, México</p>
+
+        <h3>Horarios</h3>
+        <p>Lunes:   Cerrado<br>
+        Martes:   - 10:00 am - 6:00 pm<br>
+        Miercoles:- 10:00 am - 6:00 pm<br>
+        Jueves:   - 10:00 am - 6:00 pm<br>
+        Viernes:  - 10:00 am - 6:00 pm<br>
+        Sabado:   - 10:00 am - 6:00 pm<br>
+        Domingo:  - 10:00 am - 6:00 pm</p>
+      </div>
+
+      <!-- Mapa de Google Maps -->
+      <iframe class="mapa"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3793.841192435364!2d-96.13940378463541!3d18.085372987136166!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cdf77a1a7b8f4d%3A0x6e3d2dbd2420a3f2!2sMuseo%20Regional%20de%20Tuxtepec%20%22Casa%20Verde%22!5e0!3m2!1ses!2smx!4v1695470912345!5m2!1ses!2smx"
+        style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Museo Regional Casa Verde. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

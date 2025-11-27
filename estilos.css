@@ -1,0 +1,185 @@
+/* estilos.css */
+
+/* Reset y configuración base */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Georgia, serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Encabezado del museo */
+.header-museo {
+  width: 100%;
+  max-width: 1516px;
+  margin: 0 auto;
+  height: 100px;
+  background-color: #196234;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px; /* espacio entre logo y título */
+  padding: 0 20px;
+}
+
+.logo-museo {
+  height: 80px;
+}
+
+.header-museo h1 {
+  margin: 0;
+  color: white;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 4vw, 48px);
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* Menú de navegación */
+nav {
+  width: 100%;
+  max-width: 1516px;
+  margin: 0 auto;
+  height: 43px;
+  background-color: #50824E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative; /* asegura que quede visible sobre las secciones */
+  z-index: 10;
+  overflow: hidden;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: Georgia, serif;
+  font-size: clamp(10px, 1.2vw, 16px);
+  white-space: nowrap;
+  padding: 5px 8px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #1b5e20;
+  border-radius: 5px;
+}
+
+/* Contenedor principal */
+main {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Secciones */
+section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  width: 100%;
+  font-family: Georgia, serif;
+}
+
+section:nth-child(even) {
+  background-color: #f4f4f4;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2e7d32;
+  color: white;
+  width: 100%;
+}
+
+/* Bienvenida */
+.bienvenida {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 40px 20px;
+  line-height: 1.8;
+}
+
+.bienvenida h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #196234;
+}
+
+.bienvenida p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Sección Historia */
+.historia-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.historia-contenido {
+  width: 100%;
+}
+
+.historia-parrafo {
+  margin-bottom: 40px;
+  text-align: justify;
+}
+
+.historia-imagen {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+nav {
+  min-height: 50px; /* asegura que tenga espacio */
+  overflow: visible !important; /* evita que corte el contenido */
+  background-color: #50824E !important; /* fuerza el fondo verde */
+}
+
+nav ul li a {
+  color: white !important; /* asegura que el texto sea visible */
+  font-size: 16px;
+}
+
+.tienda-imagen {
+  width: 70%;       /* ancho relativo al contenedor */
+  max-width: 400px; /* no se hace más grande que 400px */
+  height: auto;     /* mantiene proporción */
+  display: block;
+  margin: 20px auto; /* centra la imagen */
+}
+
